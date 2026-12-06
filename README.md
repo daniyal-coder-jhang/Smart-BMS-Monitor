@@ -3,6 +3,7 @@ Windows Bluetooth Smart BMS Monitor App (JBD, JK, DALY)
 # ⚡ Smart BMS Monitor
 
 A modern, standalone Windows desktop application to monitor and control **JBD / Xiaoxiang**, **JK (Jikong)**, and **DALY** Smart Battery Management Systems wirelessly over Laptop Bluetooth (BLE).
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/bffd3345-e946-452a-8913-377e4da81b9b" />
 
 ## ✨ Features
 - **Wireless Bluetooth (BLE) Connection:** No USB/RS485 cables required.
