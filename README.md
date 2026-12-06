@@ -1,13 +1,12 @@
-# Smart-BMS-Monitor
-Windows Bluetooth Smart BMS Monitor App (JBD, JK, DALY)
-# ⚡ Smart BMS Monitor
+# ⚡ Smart BMS Monitor for PC (Windows 10/11)
 
-A modern, standalone Windows desktop application to monitor and control **JBD / Xiaoxiang**, **JK (Jikong)**, and **DALY** Smart Battery Management Systems wirelessly over Laptop Bluetooth (BLE).
+**Smart BMS Monitor for PC** is a standalone **Windows 10/11 Bluetooth (BLE) BMS software** to monitor and control **JK (Jikong) BMS**, **JBD / Xiaoxiang BMS**, and **DALY BMS** wirelessly from your laptop or desktop PC.
+
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/bffd3345-e946-452a-8913-377e4da81b9b" />
 
 ## ✨ Features
-- **Wireless Bluetooth (BLE) Connection:** No USB/RS485 cables required.
-- **Multi-BMS Support:** Auto-detects **JK BMS**, **JBD / Xiaoxiang**, and **DALY** protocols.
+- **Wireless Bluetooth (BLE) Connection:** No USB/RS485 cables required — works directly with laptop Bluetooth.
+- **Multi-BMS Support:** Auto-detects **JK BMS Windows Bluetooth Software**, **JBD / Xiaoxiang BMS PC App**, and **DALY BMS Windows Monitor** protocols.
 - **Live Telemetry Dashboard:** Circular SOC gauge, Voltage, Current, Power (W), Max Temperature, Cycles, and SOH.
 - **Real-Time Power Trend Graph:** Live updating power curve.
 - **Individual Cell Monitoring:** Live cell voltages with HIGH / LOW badges, Min/Max/Delta (mV) imbalance stats, and health bars.
